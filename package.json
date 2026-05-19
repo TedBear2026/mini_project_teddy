@@ -1,0 +1,27 @@
+{
+  "name": "mini_project_teddy",
+  "version": "1.0.0",
+  "description": "projek teddy ",
+  "keywords": [
+    "mini",
+    "project"
+  ],
+  "homepage": "https://github.com/TedBear2026/mini_project_teddy#readme",
+  "bugs": {
+    "url": "https://github.com/TedBear2026/mini_project_teddy/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/TedBear2026/mini_project_teddy.git"
+  },
+  "license": "ISC",
+  "author": "Teddy",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
